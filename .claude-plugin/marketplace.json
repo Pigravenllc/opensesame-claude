@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "opensesame",
+  "description": "The Open Sesame plugin for Claude.",
+  "owner": {
+    "name": "Pigraven LLC"
+  },
+  "plugins": [
+    {
+      "name": "opensesame",
+      "source": "./",
+      "description": "Search, save and organize recipes on Open Sesame from Claude.",
+      "category": "lifestyle"
+    }
+  ]
+}
