@@ -1,7 +1,8 @@
 {
   "name": "opensesame",
+  "displayName": "Open Sesame",
   "description": "Search, save and organize recipes on Open Sesame from Claude: public search without signing in, your own recipe box and cookbooks once you sign in.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Pigraven LLC"
   },
@@ -14,5 +15,8 @@
     "cooking",
     "meal-planning"
   ],
-  "privacyPolicyUrl": "https://opensesame.pigraven.com/privacy"
+  "privacyPolicyUrl": "https://opensesame.pigraven.com/privacy",
+  "termsOfServiceUrl": "https://opensesame.pigraven.com/terms",
+  "documentationUrl": "https://opensesame.pigraven.com/claude",
+  "supportUrl": "mailto:opensesame@pigraven.com"
 }
